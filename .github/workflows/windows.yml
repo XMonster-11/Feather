@@ -1,0 +1,22 @@
+name: Windows
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: cargo fmt --check
+      - run: cargo test --locked --release
+      - run: cargo build --locked --release
+      - run: |
+          Set-Location target/release
+          $hash = (Get-FileHash feather.exe -Algorithm SHA256).Hash
+          "$hash  feather.exe" | Set-Content SHA256SUMS.txt -Encoding ascii
+      - uses: actions/upload-artifact@v4
+        with:
+          name: feather-windows-x64
+          path: |
+            target/release/feather.exe
+            target/release/SHA256SUMS.txt

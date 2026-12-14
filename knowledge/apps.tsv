@@ -1,0 +1,111 @@
+# executable|display name|category|guidance
+studio64.exe|Android Studio|Development|Finish builds and save open projects before closing the editor.
+idea64.exe|IntelliJ IDEA|Development|Check for active builds, tests and unsaved code.
+devenv.exe|Visual Studio|Development|Stopping the editor can interrupt debugging and builds.
+rider64.exe|Rider|Development|Finish builds and save open projects first.
+pycharm64.exe|PyCharm|Development|Check for active Python tasks before closing.
+cursor.exe|Cursor|Development|Check for running tasks and save your changes.
+git.exe|Git|Development|Let file updates and transfers finish.
+dart.exe|Dart|Runtime|Editors and Flutter builds may use this helper.
+emulator.exe|Android Emulator|Virtualization|Close virtual devices from the emulator when finished.
+qemu-system-x86_64.exe|QEMU virtual device|Virtualization|Shut down the virtual device from its own controls.
+virtualboxvm.exe|VirtualBox machine|Virtualization|Save the guest session before shutting it down.
+vboxheadless.exe|VirtualBox background machine|Virtualization|A virtual machine may still be running without a window.
+vmware-vmx.exe|VMware virtual machine|Virtualization|Use the guest shutdown controls to avoid losing work.
+wslhost.exe|Windows Linux helper|Runtime|Linux applications can depend on this helper.
+wslservice.exe|Windows Linux service|Services|Linux environments and containers may need this service.
+rustc.exe|Rust compiler|Development|Let builds finish before closing your development tools.
+wt.exe|Windows Terminal|Terminal|Check for running commands before closing.
+ms-teams.exe|Microsoft Teams|Chat|Closing Teams can interrupt a call or notifications.
+slack.exe|Slack|Chat|Check for calls and unfinished messages.
+telegram.exe|Telegram|Chat|Check active calls and downloads first.
+zoom.exe|Zoom|Chat|Closing Zoom can end a call or recording.
+whatsapp.exe|WhatsApp|Chat|Check active calls before closing.
+obs64.exe|OBS Studio|Media|Check for a live stream or active recording.
+photoshop.exe|Adobe Photoshop|Editor|Save open documents before closing.
+blender.exe|Blender|Editor|Check for active renders and unsaved projects.
+winword.exe|Microsoft Word|Editor|Save all open documents first.
+excel.exe|Microsoft Excel|Editor|Save workbooks and check running calculations first.
+powerpnt.exe|Microsoft PowerPoint|Editor|Save presentations and check for a running slide show.
+outlook.exe|Microsoft Outlook|Sync|Check drafts and outgoing mail before closing.
+dropbox.exe|Dropbox|Sync|Pause file transfers from Dropbox if needed.
+googledrivefs.exe|Google Drive|Sync|Closing can interrupt uploads or access to cloud files.
+epicgameslauncher.exe|Epic Games Launcher|Gaming|Games and updates may rely on this launcher.
+epicwebhelper.exe|Epic Games web helper|Helper|The games launcher uses this helper to display content.
+battle.net.exe|Battle.net|Gaming|Check running games and downloads.
+riotclientservices.exe|Riot Client|Gaming|Running games may depend on this launcher.
+gamebar.exe|Xbox Game Bar|Gaming|Check active captures and voice chat.
+nvidia overlay.exe|NVIDIA overlay|Gaming|Check for active game capture before closing.
+opera.exe|Opera|Browser|Save forms and check downloads before closing.
+vivaldi.exe|Vivaldi|Browser|Save forms and check downloads before closing.
+bravecrashhandler.exe|Brave crash reporting|Helper|A background helper for browser error reports.
+bravecrashhandler64.exe|Brave crash reporting (64-bit)|Helper|A background helper for browser error reports.
+phoneexperiencehost.exe|Phone Link|Sync|Your phone may be sharing notifications or calls.
+startmenuexperiencehost.exe|Windows Start menu|Windows|Windows uses this to display the Start menu.
+textinputhost.exe|Windows text input|Windows|Windows uses this for keyboard and text input.
+widgets.exe|Windows Widgets|Windows|Manage widgets from the taskbar settings.
+securityhealthsystray.exe|Windows Security notifications|Security|Leave security notifications running.
+smartscreen.exe|Microsoft Defender SmartScreen|Security|Leave Windows protection running.
+deepseek harness.exe|DeepSeek Harness|Assistant|Check for active conversations or background tasks before quitting.
+nox.exe|Nox Android emulator|Emulator|If you are finished with Android, save your work and shut down each device in Nox.
+multiplayermanager.exe|Nox multi-instance manager|Emulator|Shut down unused virtual devices in the manager before quitting it.
+multiplayercefwing.exe|Nox interface helper|Helper|Close the Nox manager instead of stopping its interface workers.
+noxvmhandle.exe|Nox virtual device|Virtualization|Shut down the device in Nox to avoid interrupting Android apps.
+noxvmsvc.exe|Nox virtualization helper|Virtualization|Manage virtual devices from Nox. Leave the helper alone.
+bignoxproxy.exe|Nox proxy helper|Helper|Exit Nox from its own controls when no device is needed.
+steelseriesgg.exe|SteelSeries GG|Device|Keep it if you use audio routing, shortcuts or device profiles.
+steelseriesggez.exe|SteelSeries GG helper|Device|May support audio and device tools. Check GG settings first.
+steelseriesengine.exe|SteelSeries Engine|Device|Your keyboard, mouse or headset may rely on custom profiles.
+steelseriessonar.exe|SteelSeries Sonar|Device|Closing this may interrupt headset sound, microphone or voice chat.
+steelseriesmoments.exe|SteelSeries Moments|Capture|If you do not record game clips, turn capture off inside SteelSeries GG.
+steelseriesprism.exe|SteelSeries Prism|Lighting|If you do not need lighting effects, change them in SteelSeries GG.
+ledkeeper2.exe|MSI lighting helper|Lighting|If you do not need RGB effects, check Mystic Light settings.
+msi.centralserver.exe|MSI Center helper|Device|May support hardware profiles. Check MSI Center before making changes.
+msi.terminalserver.exe|MSI Center task helper|Device|Manage this through MSI Center. Device features may rely on it.
+msi.true color.exe|MSI True Color|Device|May manage the current display color profile.
+msi_case_service.exe|MSI case controls|Device|Leave hardware services alone. Check MSI Center settings.
+msi_central_service.exe|MSI Center service|Device|Hardware monitoring and profiles may rely on this service.
+mystic_light_service.exe|Mystic Light service|Device|Change lighting preferences in the device software.
+lightkeeperservice.exe|Lighting service|Device|Check the hardware utility before changing lighting services.
+rtkauduservice64.exe|Realtek audio helper|Device|Keep for sound devices and microphone features.
+googleplaygamesservices.exe|Google Play Games service|Gaming|Use Google Play Games settings if you are finished playing.
+gamingservices.exe|Microsoft Gaming Services|Gaming|Installed games may need this even when no game window is open.
+gamingservicesnet.exe|Gaming Services networking|Gaming|Games may need this to connect or sign in.
+gameinputredistservice.exe|GameInput service|Gaming|Controllers and games may need this input service.
+xboxservice.exe|Xbox service|Gaming|Check the Xbox app before changing game services.
+onedrive.sync.service.exe|OneDrive sync service|Sync|Pause sync through OneDrive if file transfers can wait.
+spotifylauncher.exe|Spotify launcher|Helper|Quit Spotify through its own menu when playback is finished.
+video.ui.exe|Windows video player|Media|Close the player if you have finished watching.
+systemsettings.exe|Windows Settings|Desktop app|Close the Settings window when you have finished making changes.
+snippingtool.exe|Snipping Tool|Desktop app|Save any captures before closing the window.
+wmiprvse.exe|Windows management provider|Windows|Apps use this to read device and system information.
+applicationframehost.exe|Windows app frame host|Windows|Windows uses this to display app windows.
+mousocoreworker.exe|Windows Update worker|Windows|Allow update checks and installations to finish.
+musnotifyicon.exe|Windows Update notifications|Windows|Leave update notifications running.
+aggregatorhost.exe|Windows background host|Windows|Check the file location before acting on this name.
+useroobebroker.exe|Windows setup helper|Windows|Windows uses this during user setup.
+comppkgsrv.exe|Windows component package helper|Windows|Leave Windows app support components running.
+spoolsv.exe|Print spooler|Services|Manage queued print jobs through Windows settings.
+wudfhost.exe|Windows device driver host|Windows|Connected devices may need this process.
+vmcompute.exe|Windows virtualization service|Virtualization|Containers, emulators and virtual machines may use this service.
+sqlwriter.exe|SQL Server backup helper|Services|Database backup software may need this service.
+officeclicktorun.exe|Microsoft Office service|Services|Office apps and updates use this service.
+sdxhelper.exe|Office update helper|Helper|Let any Office updates finish.
+securityhealthservice.exe|Windows Security service|Security|Leave security monitoring running.
+mpdefendercoreservice.exe|Microsoft Defender core|Security|Leave antivirus services running.
+defenderaiplatformhost.exe|Defender analysis helper|Security|Leave protection components running.
+defendersessionhelper.exe|Defender session helper|Security|Leave protection components running.
+nissrv.exe|Defender network inspection|Security|Leave network protection running.
+wscript.exe|Windows Script Host|Runtime|A script may be performing a scheduled task. Check the launcher.
+bun.exe|Bun JavaScript runtime|Runtime|Check development servers and tools before ending a task.
+cargo.exe|Cargo build manager|Development|Let Rust builds and tests finish first.
+vctip.exe|Visual C++ helper|Helper|Check whether a build or developer tool is active.
+uv.exe|Python environment manager|Runtime|May be installing packages or running a Python tool.
+uvx.exe|Python tool launcher|Runtime|Check active Python tools before interrupting them.
+node_repl.exe|Node interactive runtime|Runtime|A development session may depend on this helper.
+chroma-mcp.exe|Chroma tool server|Runtime|May support an active development or search session.
+codex-code-mode-host.exe|Codex tool host|Helper|Keep while an assistant task is running.
+codex-computer-use-swift.exe|Codex desktop helper|Helper|May support an active computer task.
+codex-windows-sandbox-service.exe|Codex sandbox service|Services|Development tasks can depend on this service.
+crashpad_handler.exe|Crash reporting helper|Helper|Check which app started this helper. It may restart automatically.
+netstat.exe|Network status utility|Helper|Shows network activity for the app or person that started it.
